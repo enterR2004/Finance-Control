@@ -1,0 +1,55 @@
+/* ======== THEME RED / DARK ======== */
+
+body {
+    background: #0d0d0d !important;
+    color: white !important;
+    font-family: 'Inter', sans-serif !important;
+}
+
+/* Container padrão das telas do Breeze */
+.max-w-md {
+    background: #1a1a1a !important;
+    padding: 40px;
+    border-radius: 10px;
+    border: 1px solid #ff1a1a;
+    margin-top: 60px;
+}
+
+/* Labels */
+label, .text-gray-600 {
+    color: #ff1a1a !important;
+}
+
+/* Inputs */
+input {
+    background: #000 !important;
+    border: 1px solid #ff1a1a !important;
+    color: white !important;
+}
+
+/* Botão primário */
+button, .primary-button {
+    background: #ff1a1a !important;
+    color: white !important;
+    border-radius: 6px !important;
+    padding: 10px 20px !important;
+    border: none !important;
+    transition: 0.3s !important;
+}
+
+button:hover, .primary-button:hover {
+    background: #cc0000 !important;
+}
+
+/* Links */
+a {
+    color: #ff1a1a !important;
+}
+a:hover {
+    color: #ff4d4d !important;
+}
+
+/* Caixa do guest layout */
+.min-h-screen {
+    background: #0d0d0d !important;
+}
